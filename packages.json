@@ -201,7 +201,13 @@
             ],
             "config-opts": [
                 "--with-pdo-dblib={prefix}"
-            ]
+            ],
+            "tests": {
+                "comment": "PDO_DBLIB_TEST_DSN, here its default, keeps PHP 8.6's common.phpt from reading Pdo\\Dblib::ATTR_CONNECTION_TIMEOUT in run-tests.php, which runs without the extension.",
+                "env": {
+                    "PDO_DBLIB_TEST_DSN": "dblib:host=localhost;dbname=test"
+                }
+            }
         },
         "pdo_firebird": {
             "source": "bundled",
