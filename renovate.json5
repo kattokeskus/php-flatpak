@@ -46,6 +46,18 @@
             "allowedVersions": "~8.6.0"
         },
         {
+            // extensions not built for PHP 8.6 ("php" in packages.json): remove one
+            // from both once a release supports PHP 8.6
+            "matchPackageNames": [
+                "apcu",
+                "imagick",
+                "redis",
+                "xdebug",
+                "NoiseByNorthwest/php-spx"
+            ],
+            "prHeader": "> [!IMPORTANT]\n> This extension is not built for PHP 8.6 yet. Check whether {{{depName}}} {{{newVersion}}} supports PHP 8.6. If it does, enable it: remove its `php` and `comment` in `packages.json`, so that it is built for every PHP version, and remove it from this rule in `renovate.json5`."
+        },
+        {
             // the MySQL test service stays on the 8.4 LTS
             "matchPackageNames": [
                 "docker.io/library/mysql"
