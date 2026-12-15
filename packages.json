@@ -398,7 +398,7 @@
     },
     "deps": {
         "enchant": {
-            "version": "2.8.21",
+            "version": "2.8.22",
             "url": "https://github.com/rrthomas/enchant/releases/download/v{version}/enchant-{version}.tar.gz",
             "buildsystem": "autotools",
             "config-opts": [
