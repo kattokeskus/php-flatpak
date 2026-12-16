@@ -89,7 +89,8 @@ and by hand, on `ubuntu-26.04` (`ubuntu-26.04-arm` for aarch64): plan → php �
 composer and extensions, one job for each SDK branch and package
 ([package.yaml](.github/workflows/package.yaml): the generated manifest built
 with [flatpak-builder](https://github.com/marketplace/actions/flatpak-builder)
-in the branch's `freedesktop-<branch>` container; `MAX_PARALLEL`, default 4;
+in the branch's `freedesktop-<branch>` container, on the SDK installed in it
+(masked, not updated from Flathub); `MAX_PARALLEL`, default 4;
 by hand, `packages` takes ids or `<id>//<branch>`) → on main, tag and pages:
 every package on every branch as a flatpak
 repository on GitHub Pages, signed with the key in secrets `GPG_PRIVATE_KEY`,
