@@ -40,7 +40,7 @@
         ],
         "versions": {
             "8.4": {
-                "version": "8.4.28",
+                "version": "8.4.29",
                 "config-opts": [
                     "--enable-opcache"
                 ],
@@ -54,10 +54,10 @@
                 ]
             },
             "8.5": {
-                "version": "8.5.13"
+                "version": "8.5.14"
             },
             "8.6": {
-                "version": "8.6.0"
+                "version": "8.6.1"
             }
         }
     },
