@@ -476,7 +476,7 @@
             }
         },
         "freetds": {
-            "version": "1.6.4",
+            "version": "1.6.5",
             "url": "https://www.freetds.org/files/stable/freetds-{version}.tar.gz",
             "buildsystem": "autotools",
             "config-opts": [
