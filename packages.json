@@ -524,7 +524,7 @@
             }
         },
         "libpq": {
-            "version": "18.7",
+            "version": "19.0",
             "url": "https://ftp.postgresql.org/pub/source/v{version}/postgresql-{version}.tar.bz2",
             "buildsystem": "simple",
             "build-commands": [
