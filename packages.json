@@ -495,7 +495,7 @@
             }
         },
         "imagemagick": {
-            "version": "7.1.2-35",
+            "version": "7.1.2-38",
             "url": "https://github.com/ImageMagick/ImageMagick/archive/refs/tags/{version}.tar.gz",
             "buildsystem": "autotools",
             "config-opts": [
