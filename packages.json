@@ -65,7 +65,7 @@
         "apcu": {
             "comment": "APCu 5.1.28 does not build on PHP 8.6 (no EMPTY_SWITCH_DEFAULT_CASE, XtOffsetOf): add 8.6 with the release that does. renovate.json5 lists it in its PHP 8.6 rule too.",
             "source": "pecl",
-            "version": "5.1.28",
+            "version": "5.2.0",
             "php": [
                 "8.4",
                 "8.5"
