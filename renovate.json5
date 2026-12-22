@@ -49,7 +49,6 @@
             // extensions not built for PHP 8.6 ("php" in packages.json): remove one
             // from both once a release supports PHP 8.6
             "matchPackageNames": [
-                "apcu",
                 "imagick",
                 "redis",
                 "xdebug",
