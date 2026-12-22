@@ -535,7 +535,7 @@
             }
         },
         "libsodium": {
-            "version": "1.0.22",
+            "version": "1.0.23",
             "url": "https://github.com/jedisct1/libsodium/releases/download/{version}-RELEASE/libsodium-{version}.tar.gz",
             "buildsystem": "autotools",
             "config-opts": [
