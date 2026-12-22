@@ -282,6 +282,12 @@
                 "--with-pgsql={prefix}"
             ],
             "tests": {
+                "comment": "PostgreSQL 19 forces standard_conforming_strings on; these three set it to 0 and expect its doubled backslashes (php/php-src#26384 pins its CI to 18 for the same reason)",
+                "skip": [
+                    "tests/10pg_convert_9.phpt",
+                    "tests/12pg_insert_9.phpt",
+                    "tests/14pg_update_9.phpt"
+                ],
                 "services": [
                     "postgres"
                 ],
