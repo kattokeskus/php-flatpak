@@ -16,8 +16,8 @@ gettext, gmp, imagick, intl, ldap, mysqli, pcntl, pdo_dblib, pdo_firebird,
 pdo_mysql, pdo_odbc, pdo_pgsql, pgsql, redis, shmop, snmp, soap, sockets, sodium,
 spx, sysvmsg, sysvsem, sysvshm, tidy, vips, xdebug, xhprof, xsl, zip. pdo,
 pdo_sqlite, opcache and the other common extensions are built into PHP. No
-imap: its c-client library is unmaintained. Not yet for PHP 8.6: imagick, redis,
-spx and xdebug, whose releases do not build on it (`php` in packages.json).
+imap: its c-client library is unmaintained. Not yet for PHP 8.6: imagick, spx
+and xdebug, whose releases do not build on it (`php` in packages.json).
 
 ## Usage
 
