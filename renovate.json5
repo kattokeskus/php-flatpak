@@ -50,7 +50,6 @@
             // from both once a release supports PHP 8.6
             "matchPackageNames": [
                 "imagick",
-                "redis",
                 "xdebug",
                 "NoiseByNorthwest/php-spx"
             ],
