@@ -449,7 +449,7 @@
         },
         "firebird": {
             "comment": "Prebuilt client; the build number in the file name is updated by hand: Renovate's version bump fails with HTTP 404 until then.",
-            "version": "5.0.4",
+            "version": "5.0.5",
             "build": "1812",
             "url": "https://github.com/FirebirdSQL/firebird/releases/download/v{version}/Firebird-{version}.{build}-0-linux-{arch}.tar.gz",
             "arch": {
