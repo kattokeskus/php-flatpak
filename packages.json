@@ -127,7 +127,7 @@
         "imagick": {
             "comment": "Imagick 3.8.1 does not build on PHP 8.6 (no XtOffsetOf, zval_dtor): add 8.6 with the release that does. renovate.json5 lists it in its PHP 8.6 rule too.",
             "source": "pecl",
-            "version": "3.8.1",
+            "version": "3.8.2",
             "php": [
                 "8.4",
                 "8.5"
